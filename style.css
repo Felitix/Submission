@@ -1,0 +1,64 @@
+body {
+  background: #f1f3f5;
+  color: #212529;
+  font-family: Arial, sans-serif;
+}
+
+.pageHeader,
+.pageFooter,
+.profilePanel,
+.detailsPanel,
+.linkPanel {
+  background: #17191c;
+  color: #fff;
+}
+
+.pageHeader h1 {
+  font-weight: 600;
+}
+
+.profileImage {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #343a40;
+}
+
+.detailsPanel a {
+  color: #b9d7ff;
+  text-decoration: none;
+}
+
+.detailsPanel a:hover {
+  text-decoration: underline;
+}
+
+.detailsPanel dt {
+  color: #adb5bd;
+  font-weight: 500;
+}
+
+.detailsPanel dd {
+  overflow-wrap: anywhere;
+}
+
+.linkPanel .btn {
+  border-color: #adb5bd;
+}
+
+.linkPanel .btn:hover {
+  color: #17191c;
+  background: #fff;
+}
+
+.pageFooter {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .profileImage {
+    height: 300px;
+  }
+}
